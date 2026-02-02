@@ -53,6 +53,29 @@ class HomePage extends StatelessWidget {
             SizedBox(height: 20), // Adds space between widgets
             // TASK 5: Change the subtitle text
             // 👉 Update this smaller subtitle with a brief description.
+            // Round 1
+            Card(
+  elevation: 4,
+  margin: EdgeInsets.all(16),
+  child: Padding(
+    padding: EdgeInsets.all(16),
+    child: Row(
+      children: [
+        Icon(Icons.person, size: 50, color: Colors.blue),
+        SizedBox(width: 16),
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Student Name', 
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+            Text('Major: Computer Science', 
+              style: TextStyle(color: Colors.grey)),
+          ],
+        ),
+      ],
+    ),
+  ),
+),
             Text(
               'This is my first modification.',
               style: TextStyle(fontSize: 16, color: Colors.grey),
